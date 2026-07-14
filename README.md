@@ -1,6 +1,7 @@
 # Karma Score – HR Reliability Tool
 
 🌐 Live Demo: https://karma-score.netlify.app/
+
 A full-stack HR reliability management system. Employees receive a weighted
 "Karma Score" based on manager reviews, peer reviews, attendance, and tenure.
 HR can track top/low performers and resolve disputes over unfair reviews.
